@@ -1,0 +1,146 @@
+h1 {
+  color: white;
+  text-align: center;
+  margin: 50px;
+  font-size: 40px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+body {
+  background-color: rgb(186, 110, 205);
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin: 50px;
+}
+
+.container {
+  width: 300px;
+  height: 400px;
+
+  position: relative;
+  overflow: hidden;
+
+  background: black;
+  cursor: pointer;
+  box-shadow: 0 0 5px #000;
+}
+
+.foto {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(77, 77, 77, 0.9);
+  color: mediumorchid;
+
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.container:hover .overlay {
+  opacity: 1;
+}
+
+.items {
+  padding-left: 20px;
+  letter-spacing: 3px;
+}
+
+.head {
+  font-size: 30px;
+  line-height: 40px;
+
+  transform: translateY(40px);
+  transition: all 0.7s;
+}
+
+.head hr {
+  display: block;
+  width: 0;
+
+  border: none;
+  border-bottom: solid 2px mediumorchid;
+
+  bottom: 0;
+  left: 20px;
+
+  transition: all 0.5s;
+}
+
+.price .old {
+  text-decoration: line-through;
+  color: rgb(179, 179, 179);
+}
+
+.cart {
+  font-size: 12px;
+  opacity: 0;
+  letter-spacing: 1px;
+  font-family: "Lato", sans-serif;
+
+  transform: translateY(40px);
+  transition: all 0.7s;
+}
+
+.cart i {
+  font-size: 16px;
+}
+
+.cart span {
+  margin-left: 10px;
+}
+
+.container:hover .overlay {
+  opacity: 1;
+}
+
+.container:hover .overlay .head {
+  transform: translateY(0px);
+}
+
+.container:hover .overlay hr {
+  width: 75px;
+  transition-delay: 0.4s;
+}
+
+.container:hover .overlay .price {
+  transform: translateY(0px);
+  transition-delay: 0.3s;
+  opacity: 1;
+}
+
+.container:hover .overlay .cart {
+  transform: translateY(0px);
+  transition-delay: 0.6s;
+  opacity: 1;
+}

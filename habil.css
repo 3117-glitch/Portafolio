@@ -1,0 +1,18 @@
+body {
+    background-color: rgb(110, 140, 205) !important;
+}
+h1{
+    text-align: center;
+    padding: 20px;
+    color: white !important;
+}
+.card-group {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 30px;
+}
+img{
+    opacity: 0.8;
+}
